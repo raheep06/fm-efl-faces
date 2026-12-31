@@ -13,7 +13,7 @@ with open("data/clubs.csv") as f:
     for row in reader:
         if row["teams"]:
             for team in json.loads(row["teams"]):
-                team_to_club[team["id"]] = row["name"] # Map team ID to club name
+                team_to_club[team["team_id"]] = row["name"] # Map team ID to club name
 
 # club name -> division, from fixtures in the three EFL competitions
 club_division = {}
