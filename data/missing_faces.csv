@@ -1,0 +1,626 @@
+name,age,club_name,division,unique_id,has_face,has_icon
+Tommy Neale,20,Leicester City,EFL League One,2000177606,False,False
+Harvey Lawson,19,Notts County,EFL League One,2000306414,False,False
+Zac Denman,19,Notts County,EFL League One,2000306422,False,False
+George Daldy,18,Northampton Town,EFL League Two,2000336468,False,False
+Sean Costelloe,19,Fleetwood Town,EFL League Two,2000362714,False,False
+Luke Schofield,18,Huddersfield Town,EFL League One,2000371007,False,False
+Michael Stanley,18,Burnley,Championship,2000385849,False,False
+Connor Edwards,18,Burnley,Championship,2000385855,False,False
+Harry Sutherington,18,Leicester City,EFL League One,2000388559,False,False
+Will Lawrence,18,Leicester City,EFL League One,2000388664,False,False
+Alpha Diallo,18,Leicester City,EFL League One,2000388665,False,False
+Owen Hayden-Taylor,19,Crewe Alexandra,EFL League Two,2000389479,False,False
+Donte Frank,17,Colchester United,EFL League Two,2000389591,False,False
+Caiden Lewis,17,Colchester United,EFL League Two,2000390058,False,False
+Istan Henry,17,Colchester United,EFL League Two,2000390062,False,False
+Will Daniels,18,Leicester City,EFL League One,2000390332,False,False
+Dean Gardner,18,Rotherham United,EFL League Two,2000390504,False,False
+Max Truswell,18,Rotherham United,EFL League Two,2000391401,False,False
+Jack Perniskie,18,Milton Keynes Dons,EFL League One,2000393938,False,False
+Klaudio Krasniqi,25,Crawley Town,EFL League Two,2000394844,False,False
+Oliver McTweed,18,Wrexham,Championship,2000396994,False,False
+George Cruise,18,Wrexham,Championship,2000396996,False,False
+Tommy Clayton,18,Wrexham,Championship,2000396997,False,False
+Alfie Hough,18,Sheffield United,Championship,2000397899,False,False
+Riquelme Thompson-Jones,18,Birmingham City,Championship,2000401070,False,False
+Jake Andrassy,18,Barnsley,EFL League One,2000404787,False,False
+Max Rayner,18,Barnsley,EFL League One,2000404792,False,False
+Ewan Dodgson,20,Wigan Athletic,EFL League One,2000406918,False,False
+Daniel Emmanuel,18,Notts County,EFL League One,2000413170,False,False
+Nikodem Szczesny,18,Notts County,EFL League One,2000413171,False,False
+Adam Rowe,18,Notts County,EFL League One,2000413173,False,False
+Mylo Baker,18,Notts County,EFL League One,2000413178,False,False
+Dempsey Crace,18,Luton Town,EFL League One,2000416768,False,False
+Nadim Dagher,17,Colchester United,EFL League Two,2000434300,False,False
+Ryan Mombo,17,Colchester United,EFL League Two,2000434302,False,False
+Josh Adesanya,17,Colchester United,EFL League Two,2000434303,False,False
+Marshall Heys,17,Salford City,EFL League Two,2000442333,False,False
+James Rogerson,19,Accrington Stanley,EFL League Two,2000447996,False,False
+Quincy Dixon,16,Bristol Rovers,EFL League Two,2000450547,False,False
+George Booth,18,Reading,EFL League One,2000452484,False,False
+Aston Wilson,18,Oldham Athletic,EFL League Two,2000452705,False,False
+Thomas Cryer,17,Blackburn Rovers,Championship,2000460927,False,False
+Alfie McIlroy,17,Blackburn Rovers,Championship,2000460934,False,False
+Neo Lieu-Smith,16,Colchester United,EFL League Two,2000462614,False,False
+Jamie Morrison,17,Northampton Town,EFL League Two,2000464207,False,False
+Cooper Clark,17,Northampton Town,EFL League Two,2000464208,False,False
+Filip Opiela,17,Northampton Town,EFL League Two,2000464209,False,False
+Garvey Reynolds,17,Northampton Town,EFL League Two,2000464210,False,False
+Raff Oliveti,17,Northampton Town,EFL League Two,2000464213,False,False
+Taila Chonya,17,Northampton Town,EFL League Two,2000464214,False,False
+Morgan Laws-Randall,18,Crewe Alexandra,EFL League Two,2000464485,False,False
+Lucas Luwawu,18,Burnley,Championship,2000468094,False,False
+Alfie Dignum,17,Leicester City,EFL League One,2000468824,False,False
+Billy Devlin,17,Plymouth Argyle,EFL League One,2000469441,False,False
+Harry Jacklin,17,Leicester City,EFL League One,2000470546,False,False
+Freddie Marson,17,Leicester City,EFL League One,2000470550,False,False
+Oscar Parker,17,Colchester United,EFL League Two,2000473148,False,False
+Marley Parr-Pearson,17,Sheffield United,Championship,2000474994,False,False
+Kaion Lisbie,19,Colchester United,EFL League Two,2000476639,False,False
+Mazin Khalil,17,Crewe Alexandra,EFL League Two,2000480928,False,False
+Ryan Chadwick,17,Crewe Alexandra,EFL League Two,2000480929,False,False
+Max Wilson,17,Crewe Alexandra,EFL League Two,2000480930,False,False
+Zlatan Etuhu,17,Crewe Alexandra,EFL League Two,2000480931,False,False
+Tom Graves,17,Crewe Alexandra,EFL League Two,2000480932,False,False
+Luke Unsworth,17,Crewe Alexandra,EFL League Two,2000480933,False,False
+Gaël Nsenga,17,Crewe Alexandra,EFL League Two,2000480935,False,False
+Noah Pinder,17,Crewe Alexandra,EFL League Two,2000480936,False,False
+Will Holt,17,Crewe Alexandra,EFL League Two,2000480938,False,False
+Lucas Swann,17,Crewe Alexandra,EFL League Two,2000480939,False,False
+Michael Toko,17,Leicester City,EFL League One,2000483798,False,False
+Leo Stretton,17,Leicester City,EFL League One,2000483807,False,False
+Tinashe Manyumba,17,Leicester City,EFL League One,2000483812,False,False
+Callum Feeney,17,Burnley,Championship,2000483839,False,False
+Harry Grimshaw,17,Burnley,Championship,2000483840,False,False
+Freddie Best,17,Burnley,Championship,2000483841,False,False
+Croyde Da Costa,17,Burnley,Championship,2000483843,False,False
+Diandro Fletchman,17,Burnley,Championship,2000483844,False,False
+James Lewis,17,Burnley,Championship,2000483845,False,False
+Dylan Morison,17,Burnley,Championship,2000483846,False,False
+Vishon Masara,17,Burnley,Championship,2000483847,False,False
+Destiny Okonkwo,17,Burnley,Championship,2000483848,False,False
+Warren Taylor,17,Burnley,Championship,2000483849,False,False
+Rocco Lenney,17,Newport County,EFL League Two,2000490947,False,False
+Freddie Ingram,19,Colchester United,EFL League Two,2000499157,False,False
+Noah Town,17,Barnsley,EFL League One,2000500797,False,False
+Joel Devaney,17,Barnsley,EFL League One,2000500823,False,False
+Bobby Hassell,17,Bromley,EFL League One,2000501087,False,False
+Charlie Burton,17,Bromley,EFL League One,2000501088,False,False
+Riley Stammers,17,Bromley,EFL League One,2000501089,False,False
+Tommy O'Donnell,17,Bromley,EFL League One,2000501091,False,False
+Max Rope,17,Bromley,EFL League One,2000501092,False,False
+Jed Borders,17,Bromley,EFL League One,2000501093,False,False
+Jonathan Haftom,17,Bromley,EFL League One,2000501094,False,False
+Zack Cooley,17,Bromley,EFL League One,2000501095,False,False
+Owen Ehi-Isiwele,17,Bromley,EFL League One,2000501096,False,False
+Marli Hicken-Smith,17,Barnsley,EFL League One,2000503361,False,False
+Noah Saunders,17,Barnsley,EFL League One,2000503370,False,False
+Wes Graham,17,Wrexham,Championship,2000504015,False,False
+Henry Jones,17,Wrexham,Championship,2000504016,False,False
+Julian Widecki-Estima,17,Wrexham,Championship,2000504017,False,False
+Harry Wakenshaw,17,Wrexham,Championship,2000504018,False,False
+Carrick Murphy,17,Wrexham,Championship,2000504019,False,False
+Kian Nolan,17,Wrexham,Championship,2000504020,False,False
+Louie May-Hawkins,17,Wrexham,Championship,2000504022,False,False
+Jake Hall,17,Wrexham,Championship,2000504025,False,False
+Jac Jones,17,Wrexham,Championship,2000504026,False,False
+Thomas Watkin,17,Wrexham,Championship,2000504027,False,False
+Ethan Hodgett,17,Doncaster Rovers,EFL League One,2000505670,False,False
+Joshua Butler,17,Doncaster Rovers,EFL League One,2000505671,False,False
+Kingston Murray,17,Doncaster Rovers,EFL League One,2000505674,False,False
+Lincoln Pawlak,17,Doncaster Rovers,EFL League One,2000505675,False,False
+Alex Pavan,17,Doncaster Rovers,EFL League One,2000505676,False,False
+Morgan Clarke,17,Rotherham United,EFL League Two,2000508443,False,False
+Tobey Downing,17,Rotherham United,EFL League Two,2000508444,False,False
+Tobias Borgnis,17,Reading,EFL League One,2000508779,False,False
+Ryan Zie,17,Reading,EFL League One,2000508780,False,False
+Ainsley Covus,17,Reading,EFL League One,2000508782,False,False
+Dnayo Hunte,17,Reading,EFL League One,2000508783,False,False
+Henry Agyekum,17,Reading,EFL League One,2000508785,False,False
+Omari Zion,17,Reading,EFL League One,2000508789,False,False
+Christian Cary,17,Reading,EFL League One,2000508791,False,False
+Lewis Otis,17,Reading,EFL League One,2000508792,False,False
+Deji Odumboni,17,Bristol Rovers,EFL League Two,2000509244,False,False
+Brooklyn Kazungu,17,Milton Keynes Dons,EFL League One,2000509553,False,False
+Cole Dexter,17,West Bromwich Albion,Championship,2000510585,False,False
+Finn McGreevy,18,Birmingham City,Championship,2000511693,False,False
+Archie Quick,18,Swansea City,Championship,2000511876,False,False
+Isifu Jawara,17,Birmingham City,Championship,2000513021,False,False
+Denzil Uchenna,17,Birmingham City,Championship,2000513023,False,False
+Karamveer Cheema,17,Huddersfield Town,EFL League One,2000513408,False,False
+Zak Massoud,17,Cambridge United,EFL League One,2000514446,False,False
+Jamie Murefu,17,Cambridge United,EFL League One,2000514447,False,False
+MacDonald Murefu,17,Cambridge United,EFL League One,2000514448,False,False
+Jordan Yakubu,17,Cambridge United,EFL League One,2000514449,False,False
+Lohan McDougald,17,Cambridge United,EFL League One,2000514450,False,False
+Freddie Jolland,17,Cambridge United,EFL League One,2000514451,False,False
+Daniel Ndeda,17,Cambridge United,EFL League One,2000514452,False,False
+Daniel Herd,17,Cambridge United,EFL League One,2000514455,False,False
+Toure Murray,17,Mansfield Town,EFL League One,2000515429,False,False
+Ethan Stiver,18,York City,EFL League Two,2000521035,False,False
+Tristan Hamann-Chanes,18,Millwall,Championship,2000525614,False,False
+Louis Rogers,18,Millwall,Championship,2000525615,False,False
+Luke Chukwu,18,Norwich City,Championship,2000525915,False,False
+Rex Porter,17,Bromley,EFL League One,2000531322,False,False
+Jack Robinson,17,Cheltenham Town,EFL League Two,2000531332,False,False
+Noah Carter,17,Cheltenham Town,EFL League Two,2000531333,False,False
+Ethan Hardy,17,Cheltenham Town,EFL League Two,2000531334,False,False
+George McNamee,17,Cheltenham Town,EFL League Two,2000531335,False,False
+Charlie Croose,17,Cheltenham Town,EFL League Two,2000531336,False,False
+Ellis Rudman,17,Cheltenham Town,EFL League Two,2000531337,False,False
+Adham Slater,18,Fleetwood Town,EFL League Two,2000531347,False,False
+David Animasaun,18,Fleetwood Town,EFL League Two,2000531349,False,False
+Jensen Stansfield,18,Fleetwood Town,EFL League Two,2000531350,False,False
+Rylee Wilkinson,18,Fleetwood Town,EFL League Two,2000531351,False,False
+Kacey Myers,17,Derby County,Championship,2000531421,False,False
+Covarne Leon,17,Sheffield United,Championship,2000532207,False,False
+Fortune Jack,16,Grimsby Town,EFL League Two,2000538841,False,False
+Keelan Bryan,16,Grimsby Town,EFL League Two,2000538842,False,False
+Darius Neagu,16,Grimsby Town,EFL League Two,2000538843,False,False
+Harry Ward,16,Grimsby Town,EFL League Two,2000538844,False,False
+Joe Roberts,16,Grimsby Town,EFL League Two,2000538845,False,False
+James Binks,17,Grimsby Town,EFL League Two,2000538846,False,False
+Rhys Hall,16,Grimsby Town,EFL League Two,2000538847,False,False
+Cameron Carter,16,Grimsby Town,EFL League Two,2000538848,False,False
+Curtis Manyika,16,Grimsby Town,EFL League Two,2000538849,False,False
+Henry Chisholm,16,Grimsby Town,EFL League Two,2000538850,False,False
+Elvis Hall,17,York City,EFL League Two,2000540169,False,False
+Noah Sawkins,20,Fleetwood Town,EFL League Two,2000540752,False,False
+Kajus Čepas,16,Blackburn Rovers,Championship,2000544885,False,False
+Charlie Fletcher,16,Blackburn Rovers,Championship,2000544887,False,False
+Ethan Low,16,Blackburn Rovers,Championship,2000544888,False,False
+Archie Walls,16,Blackburn Rovers,Championship,2000544889,False,False
+Teddy Garside,16,Blackburn Rovers,Championship,2000544905,False,False
+Alfie Leech,17,Blackburn Rovers,Championship,2000544906,False,False
+Xavier Nosegbe,16,Blackburn Rovers,Championship,2000544907,False,False
+Chase Whiffing,16,Blackburn Rovers,Championship,2000544908,False,False
+Beau Kaplan,17,Barnsley,EFL League One,2000544977,False,False
+Joshua Heyes,17,Barnsley,EFL League One,2000544978,False,False
+Tom Hill,16,Shrewsbury Town,EFL League Two,2000545665,False,False
+Josh Alonge,16,Northampton Town,EFL League Two,2000547854,False,False
+Bobby Ashton,16,Northampton Town,EFL League Two,2000547855,False,False
+Jenson Campbell,16,Northampton Town,EFL League Two,2000547856,False,False
+Archie Daniels,16,Northampton Town,EFL League Two,2000547857,False,False
+Max Goodacre,17,Northampton Town,EFL League Two,2000547858,False,False
+Tom Goodman,16,Northampton Town,EFL League Two,2000547859,False,False
+Dexter Murphy,17,Northampton Town,EFL League Two,2000547860,False,False
+Harry Shipley,16,Northampton Town,EFL League Two,2000547861,False,False
+Naishayn Williams,16,Northampton Town,EFL League Two,2000547863,False,False
+Richard Ilara,17,Stockport County,EFL League One,2000549089,False,False
+Ernie Tesse-Nana,16,Stockport County,EFL League One,2000549091,False,False
+Oliver Huddleston,16,Stockport County,EFL League One,2000549092,False,False
+Joel Stott,16,Stockport County,EFL League One,2000549093,False,False
+Oscar Roberts,16,Colchester United,EFL League Two,2000551144,False,False
+Kelyan Ble,16,Colchester United,EFL League Two,2000551145,False,False
+Sam McCree,16,Colchester United,EFL League Two,2000551146,False,False
+Harrison Palmer,16,Colchester United,EFL League Two,2000551148,False,False
+Brume Okuku,16,Colchester United,EFL League Two,2000551149,False,False
+Riley Smith,16,Colchester United,EFL League Two,2000551150,False,False
+Noah Kalema,16,Colchester United,EFL League Two,2000551151,False,False
+Luciano Maffei,16,Colchester United,EFL League Two,2000551153,False,False
+Ruben Pope,16,Rochdale,EFL League Two,2000552554,False,False
+Theo Chimpango,16,Blackburn Rovers,Championship,2000553026,False,False
+Aidan Mee,16,Bolton Wanderers,Championship,2000553795,False,False
+Josh Duggan,16,Bolton Wanderers,Championship,2000553796,False,False
+Gabriel Davidson,16,Bolton Wanderers,Championship,2000553797,False,False
+Asa Littler,16,Bolton Wanderers,Championship,2000553798,False,False
+Joe Lamb,16,Bolton Wanderers,Championship,2000553799,False,False
+Na’im Zuill,16,Bolton Wanderers,Championship,2000553800,False,False
+Sonny Coyne,16,Bolton Wanderers,Championship,2000553801,False,False
+Alfie Baxter,16,Bolton Wanderers,Championship,2000553802,False,False
+Zak Doyle,16,Bolton Wanderers,Championship,2000553803,False,False
+Max Bailey,16,Crewe Alexandra,EFL League Two,2000554312,False,False
+Bobby Curran,16,Crewe Alexandra,EFL League Two,2000554313,False,False
+Joel Ewusi,16,Crewe Alexandra,EFL League Two,2000554314,False,False
+Oscar Woolford,16,York City,EFL League Two,2000555397,False,False
+Luka Ozisik,16,York City,EFL League Two,2000555398,False,False
+Jack Turner,16,York City,EFL League Two,2000555399,False,False
+DJ Penrose,16,York City,EFL League Two,2000555400,False,False
+Charlie Webster,16,York City,EFL League Two,2000555402,False,False
+Sebastian Amataj,17,Bromley,EFL League One,2000555687,False,False
+Corey Browne,16,Plymouth Argyle,EFL League One,2000555945,False,False
+Deniz Doru,16,Plymouth Argyle,EFL League One,2000555946,False,False
+Harry Locke,16,Plymouth Argyle,EFL League One,2000555947,False,False
+James Sharpe,16,Plymouth Argyle,EFL League One,2000555948,False,False
+Joel Tolcher,16,Plymouth Argyle,EFL League One,2000555949,False,False
+Jovan Wamani,16,Plymouth Argyle,EFL League One,2000555950,False,False
+Dylan Williams,17,Plymouth Argyle,EFL League One,2000555951,False,False
+Emran Boudarga-Wischoff,16,Plymouth Argyle,EFL League One,2000555952,False,False
+Tyler Clarke,16,Watford,Championship,2000555997,False,False
+Frankie Dalli,16,Watford,Championship,2000555998,False,False
+Sonny Fraser,16,Watford,Championship,2000555999,False,False
+Gameli Hoedoafia,16,Watford,Championship,2000556000,False,False
+Harrison Hudson,16,Watford,Championship,2000556001,False,False
+Erik Lipetz,16,Watford,Championship,2000556002,False,False
+Asher Neal,16,Watford,Championship,2000556003,False,False
+Dino Obiefule,16,Watford,Championship,2000556004,False,False
+Rory O'Dwyer,16,Watford,Championship,2000556005,False,False
+Will Ramsey-White,16,Watford,Championship,2000556006,False,False
+Logan Trimnell,16,Bristol City,Championship,2000556172,False,False
+Tommy Betts,17,Sheffield United,Championship,2000556368,False,False
+Oliver Rahnavard,17,Sheffield United,Championship,2000556369,False,False
+Tyrone Bishawu,17,Sheffield United,Championship,2000556379,False,False
+Theo Buckle,17,Sheffield United,Championship,2000556380,False,False
+Zac Caesar,17,Sheffield United,Championship,2000556381,False,False
+Idrys Hashim,17,Sheffield United,Championship,2000556383,False,False
+Eddie Roberts,17,Sheffield United,Championship,2000556384,False,False
+Malakai Sulemain,17,Sheffield United,Championship,2000556386,False,False
+Oliver-Jay Bentley,17,Sheffield United,Championship,2000556387,False,False
+Alfie Booker,17,Sheffield United,Championship,2000556388,False,False
+Beau Cheesewright,17,Sheffield United,Championship,2000556389,False,False
+Bailey Miller,17,Sheffield United,Championship,2000556391,False,False
+Lucas Mitton,17,Sheffield United,Championship,2000556392,False,False
+Zach Benjamin,17,Sheffield United,Championship,2000556393,False,False
+Ollie Colechin,17,Sheffield United,Championship,2000556395,False,False
+Z'Ani Jennings,17,Sheffield United,Championship,2000556396,False,False
+Jayden Shephard,17,Sheffield United,Championship,2000556397,False,False
+Sam Mann,17,Tranmere Rovers,EFL League Two,2000556662,False,False
+Ben Foxton,16,Fleetwood Town,EFL League Two,2000556680,False,False
+Zac Scrivens,16,Fleetwood Town,EFL League Two,2000556681,False,False
+Charlie Sherwood,16,Fleetwood Town,EFL League Two,2000556682,False,False
+Toby Scarlett,16,Fleetwood Town,EFL League Two,2000556683,False,False
+Ethan Robson,16,Fleetwood Town,EFL League Two,2000556685,False,False
+Beau Rochester,16,Fleetwood Town,EFL League Two,2000556686,False,False
+Gio Minopoli,16,Fleetwood Town,EFL League Two,2000556688,False,False
+Harison Davie,16,Stockport County,EFL League One,2000557172,False,False
+Ali Sharif,16,Stockport County,EFL League One,2000557173,False,False
+Jayden Caldwell,16,Stockport County,EFL League One,2000557174,False,False
+Ethan Ashton,16,Stockport County,EFL League One,2000557175,False,False
+Ritz Brown,16,Stockport County,EFL League One,2000557176,False,False
+Harry Lee-Frith,16,Stockport County,EFL League One,2000557177,False,False
+Sonny Wanstall,16,Stockport County,EFL League One,2000557178,False,False
+Ethan Heywood,16,Reading,EFL League One,2000558238,False,False
+Elijah Gayle,16,Reading,EFL League One,2000558239,False,False
+Matthias Ojo,16,Reading,EFL League One,2000558240,False,False
+Kai Russell,16,Reading,EFL League One,2000558241,False,False
+Kenaya Kaninda,16,Reading,EFL League One,2000558242,False,False
+Kaden Allsopp,16,Reading,EFL League One,2000558243,False,False
+Raef Clegg-Cawood,16,Oldham Athletic,EFL League Two,2000558614,False,False
+Joseph Warmsley,16,Oldham Athletic,EFL League Two,2000558615,False,False
+Dylan Koch,16,Oldham Athletic,EFL League Two,2000558616,False,False
+Bobby Quinn,16,Oldham Athletic,EFL League Two,2000558617,False,False
+Raeley Fitton,16,Oldham Athletic,EFL League Two,2000558618,False,False
+Isaac Anderson,16,Oldham Athletic,EFL League Two,2000558619,False,False
+Harrison Hughes,16,Oldham Athletic,EFL League Two,2000558620,False,False
+Kevin Bilotas,16,Oldham Athletic,EFL League Two,2000558621,False,False
+Harry Bedward,16,Oldham Athletic,EFL League Two,2000558622,False,False
+Joshua Ubah,16,Blackburn Rovers,Championship,2000559498,False,False
+Finley Batham,16,Walsall,EFL League Two,2000559749,False,False
+Jaden Kandemiri,16,Walsall,EFL League Two,2000559752,False,False
+Younusa Kanyi,16,Walsall,EFL League Two,2000559753,False,False
+Sonny Partridge,16,Walsall,EFL League Two,2000559754,False,False
+Ryan Sjoerdsma,16,Walsall,EFL League Two,2000559756,False,False
+Zion Tuitt,16,Walsall,EFL League Two,2000559757,False,False
+Levi Wain,16,Walsall,EFL League Two,2000559758,False,False
+Jude Worrall,16,Walsall,EFL League Two,2000559759,False,False
+Isaac Swansbury,16,York City,EFL League Two,2000560391,False,False
+James Chau,16,Wigan Athletic,EFL League One,2000560638,False,False
+Alfie Knight,16,Wigan Athletic,EFL League One,2000560640,False,False
+David Olagbemi,16,Wigan Athletic,EFL League One,2000560838,False,False
+Jack Bayley,16,Wigan Athletic,EFL League One,2000560839,False,False
+Oliver Wynne,17,Wigan Athletic,EFL League One,2000560841,False,False
+Josh Clague,16,Wigan Athletic,EFL League One,2000560843,False,False
+George Sumner,16,Wigan Athletic,EFL League One,2000560844,False,False
+Ellis Bradley,16,Wigan Athletic,EFL League One,2000560845,False,False
+Caleb Anders,16,Wigan Athletic,EFL League One,2000560846,False,False
+James Pugh,16,Wigan Athletic,EFL League One,2000560848,False,False
+Tom Curtis,16,Cheltenham Town,EFL League Two,2000560960,False,False
+Dan Stanita,16,Cheltenham Town,EFL League Two,2000560968,False,False
+Fyn Baldwin,16,Cheltenham Town,EFL League Two,2000560970,False,False
+Fred O'Connor,16,Cheltenham Town,EFL League Two,2000560971,False,False
+Ryan Todd,16,Cheltenham Town,EFL League Two,2000560972,False,False
+Owen Russell,16,Cheltenham Town,EFL League Two,2000560980,False,False
+Jonty Steadman,16,Cheltenham Town,EFL League Two,2000560981,False,False
+Archie Hill,16,Cheltenham Town,EFL League Two,2000560982,False,False
+Brook Williams,16,Cheltenham Town,EFL League Two,2000560983,False,False
+William Pegrum,16,Preston North End,Championship,2000561018,False,False
+Will McCathie,16,Preston North End,Championship,2000561019,False,False
+Tom Noonan,16,Preston North End,Championship,2000561021,False,False
+Oliver Green,16,Preston North End,Championship,2000561022,False,False
+Kian Stanford,16,Preston North End,Championship,2000561023,False,False
+Ethan Tempest,16,Preston North End,Championship,2000561024,False,False
+Alex Hickey,16,Preston North End,Championship,2000561025,False,False
+Aaron Garrigan,16,Preston North End,Championship,2000561026,False,False
+Ademidire Akarakiri,16,Norwich City,Championship,2000561190,False,False
+Ollie Mead,16,Barnsley,EFL League One,2000561909,False,False
+Dan Neilson,16,Barnsley,EFL League One,2000561913,False,False
+Charlie Rodgers,16,Barnsley,EFL League One,2000561917,False,False
+Billy Naylor,16,Barnsley,EFL League One,2000561920,False,False
+Josh Hibbins,16,Leicester City,EFL League One,2000561953,False,False
+Damian Machaka,16,Leicester City,EFL League One,2000561955,False,False
+Henry Lawrence,16,Leicester City,EFL League One,2000561956,False,False
+Mikkell Govan,16,Leicester City,EFL League One,2000561957,False,False
+Jaidon McWilliams,16,Leicester City,EFL League One,2000561958,False,False
+Olly Holmes,16,Leicester City,EFL League One,2000561959,False,False
+Dylan Swan,16,Leicester City,EFL League One,2000561960,False,False
+Sammy Irene,17,Leicester City,EFL League One,2000561961,False,False
+James Denning,16,Leicester City,EFL League One,2000561962,False,False
+Rollo Szembel,16,Leicester City,EFL League One,2000561963,False,False
+Glenn Macaj,16,West Ham United,Championship,2000562036,False,False
+Arnaldo Ugate,16,West Ham United,Championship,2000562038,False,False
+Charles Gadson,16,West Ham United,Championship,2000562040,False,False
+Lenny Noble,16,West Ham United,Championship,2000562041,False,False
+Isaac Thomas,17,West Ham United,Championship,2000562042,False,False
+Christian Lila,16,West Ham United,Championship,2000562044,False,False
+Bailey Pammenter,16,West Ham United,Championship,2000562048,False,False
+Elisha Boateng,18,Milton Keynes Dons,EFL League One,2000563118,False,False
+Blake Norton,16,Luton Town,EFL League One,2000563477,False,False
+Ollie Mowbray,16,Blackburn Rovers,Championship,2000563876,False,False
+Samuel Mbayo,16,Crewe Alexandra,EFL League Two,2000563927,False,False
+Noah Parkinson,16,Crewe Alexandra,EFL League Two,2000563930,False,False
+Zane Whelan,16,Crewe Alexandra,EFL League Two,2000563932,False,False
+Harry Barrow,16,Bradford City,EFL League One,2000566111,False,False
+Jace Ackroyd,16,Bradford City,EFL League One,2000566117,False,False
+Harry Atherton,16,Bradford City,EFL League One,2000566122,False,False
+Jacob Tighe,16,Bradford City,EFL League One,2000566126,False,False
+Levi Zari,16,Bradford City,EFL League One,2000566132,False,False
+Lucas Goodall,16,Bradford City,EFL League One,2000566133,False,False
+Gabe Holt,16,Bradford City,EFL League One,2000566134,False,False
+Jack Vipond,16,Bradford City,EFL League One,2000566138,False,False
+Reuben Allen,16,Portsmouth,Championship,2000567211,False,False
+Ethan Bell,16,Portsmouth,Championship,2000567212,False,False
+Karl Borsberry-Lewis,16,Portsmouth,Championship,2000567213,False,False
+Cruz Connor,16,Portsmouth,Championship,2000567214,False,False
+Billy Gillooly,16,Portsmouth,Championship,2000567215,False,False
+Jakub Jablonski,16,Portsmouth,Championship,2000567216,False,False
+Julian Korsah,16,Portsmouth,Championship,2000567217,False,False
+Elisha Pfupa,16,Portsmouth,Championship,2000567218,False,False
+Ben Philipson,16,Portsmouth,Championship,2000567219,False,False
+Kyran Sylvanus,16,Portsmouth,Championship,2000567220,False,False
+George Tregunna,16,Portsmouth,Championship,2000567221,False,False
+Thomas Silva,16,Gillingham,EFL League Two,2000567491,False,False
+Henry Broster,16,Gillingham,EFL League Two,2000567492,False,False
+Josh Stone,16,Gillingham,EFL League Two,2000567493,False,False
+Arthur Mhlanga,17,Gillingham,EFL League Two,2000567494,False,False
+Martins Lawal,16,Gillingham,EFL League Two,2000567495,False,False
+Luca Procopi,17,Gillingham,EFL League Two,2000567496,False,False
+Evan Surrey,16,Gillingham,EFL League Two,2000567497,False,False
+Alexandru Zinici,16,Gillingham,EFL League Two,2000567498,False,False
+Jack Kingston,16,Gillingham,EFL League Two,2000567499,False,False
+Thierry-Kai Singh,16,Stockport County,EFL League One,2000570161,False,False
+Lewis Clarke,17,Rotherham United,EFL League Two,2000570358,False,False
+Cody Mills,16,Rotherham United,EFL League Two,2000570360,False,False
+Bedri Yusuf,17,Rotherham United,EFL League Two,2000570363,False,False
+Alfie Ramsell,17,Rotherham United,EFL League Two,2000570365,False,False
+Josh Thornton,16,Rotherham United,EFL League Two,2000570367,False,False
+Bilal Abdulkadir,16,Rotherham United,EFL League Two,2000570368,False,False
+Lenny Baker,16,Rotherham United,EFL League Two,2000570372,False,False
+Logan Beveridge,16,Rotherham United,EFL League Two,2000570376,False,False
+Blayz Borgesson,17,Burnley,Championship,2000570543,False,False
+Frankie Peacock,16,Barnsley,EFL League One,2000571256,False,False
+Cain Thompson,16,Barnsley,EFL League One,2000571259,False,False
+Roan Birkenshaw,16,Barnsley,EFL League One,2000571260,False,False
+Oliver Roebuck,16,Barnsley,EFL League One,2000571261,False,False
+Jason Takasongo,16,Barnsley,EFL League One,2000571262,False,False
+Charlie Green,16,Barnsley,EFL League One,2000571264,False,False
+Kishan Dass,16,Barnsley,EFL League One,2000571266,False,False
+Finn Green,16,Barnsley,EFL League One,2000571267,False,False
+Leo Waldren,16,Oxford United,EFL League One,2000572131,False,False
+Archie Payne,16,Oxford United,EFL League One,2000572133,False,False
+Simon Folarin,16,Oxford United,EFL League One,2000572135,False,False
+Matt Mainwaring,16,Oxford United,EFL League One,2000572137,False,False
+Tyler Andrews,16,Oxford United,EFL League One,2000572138,False,False
+Hayden Vaughan,16,Oxford United,EFL League One,2000572140,False,False
+Maeson Vaughan,16,Oxford United,EFL League One,2000572142,False,False
+Fiki Adesanya,16,Oxford United,EFL League One,2000572143,False,False
+Ethan Dickinson-Annell,17,Oxford United,EFL League One,2000572144,False,False
+Harry Darbyshire-Came,17,Norwich City,Championship,2000572298,False,False
+Rupert Askham,16,Norwich City,Championship,2000572305,False,False
+Bobby Crane,16,Norwich City,Championship,2000572306,False,False
+Ollie Roberson,16,Norwich City,Championship,2000572308,False,False
+Jack Duffy,16,Norwich City,Championship,2000572309,False,False
+Aaron Goodson,16,Norwich City,Championship,2000572311,False,False
+Rio Smith-Roach,16,Norwich City,Championship,2000572313,False,False
+Henry Edwards,16,Norwich City,Championship,2000572314,False,False
+Ashton Warwick,16,Rotherham United,EFL League Two,2000573246,False,False
+Archie Saeed,16,West Bromwich Albion,Championship,2000573328,False,False
+Archie Williams,16,West Bromwich Albion,Championship,2000573329,False,False
+Dylan Nasibu,16,West Bromwich Albion,Championship,2000573330,False,False
+Ethan Smith,16,West Bromwich Albion,Championship,2000573331,False,False
+Frazer Billings,16,West Bromwich Albion,Championship,2000573332,False,False
+Jack Lines,16,West Bromwich Albion,Championship,2000573333,False,False
+James Bythell,16,West Bromwich Albion,Championship,2000573334,False,False
+Lewis Shead,16,West Bromwich Albion,Championship,2000573335,False,False
+Tyrell Hutchinson,16,West Bromwich Albion,Championship,2000573336,False,False
+Reuben Saa,16,West Bromwich Albion,Championship,2000573337,False,False
+Mackai Gee,17,Rochdale,EFL League Two,2000573398,False,False
+Lewis Platt,16,Rochdale,EFL League Two,2000573399,False,False
+Alfie Carroll,16,Rochdale,EFL League Two,2000573400,False,False
+Tom Bradley,16,Rochdale,EFL League Two,2000573401,False,False
+Lucas Cunliffe,16,Rochdale,EFL League Two,2000573402,False,False
+Fabian Nowacki,16,Rochdale,EFL League Two,2000573403,False,False
+Reece Leonard,16,Rochdale,EFL League Two,2000573404,False,False
+Cameron McCormack,16,Rochdale,EFL League Two,2000573405,False,False
+Cairo Fanning,16,Rochdale,EFL League Two,2000573406,False,False
+Joseph Connor,16,Derby County,Championship,2000574329,False,False
+Simeon Fearon,16,Derby County,Championship,2000574330,False,False
+Remi Harvey,16,Derby County,Championship,2000574331,False,False
+Ollie Lukic,16,Derby County,Championship,2000574332,False,False
+Max Nessling,16,Derby County,Championship,2000574333,False,False
+Troy Ogedengbe,17,Derby County,Championship,2000574334,False,False
+Theo Olofingbuaro,16,Derby County,Championship,2000574335,False,False
+Spencer O'Neill,16,Derby County,Championship,2000574336,False,False
+Riley Simpson,16,Derby County,Championship,2000574337,False,False
+Daniel Watmon,16,Derby County,Championship,2000574339,False,False
+Ollie Wilson,16,Derby County,Championship,2000574340,False,False
+Blake Appleyard,16,York City,EFL League Two,2000574837,False,False
+O'Rian Reid,18,Barnsley,EFL League One,2000575004,False,False
+Cassius Tanhai,17,Newport County,EFL League Two,2000576651,False,False
+Hugo Aiston,16,Shrewsbury Town,EFL League Two,2000577856,False,False
+Nyran Chaffatt,16,Shrewsbury Town,EFL League Two,2000577857,False,False
+Jack Houlston,16,Shrewsbury Town,EFL League Two,2000577858,False,False
+Arthur Shaw,16,Shrewsbury Town,EFL League Two,2000577859,False,False
+Jenson Stretton,16,Shrewsbury Town,EFL League Two,2000577860,False,False
+Jayden Rattray,16,Shrewsbury Town,EFL League Two,2000577861,False,False
+Jack Donnelly,16,Shrewsbury Town,EFL League Two,2000577862,False,False
+Lennon Barton,16,Shrewsbury Town,EFL League Two,2000577864,False,False
+Alfie Robinson,16,Stevenage,EFL League One,2000579180,False,False
+Teddy Walsh,16,Stevenage,EFL League One,2000579181,False,False
+Stan Nairne,16,Stevenage,EFL League One,2000579182,False,False
+Seb Chaudhuri,16,Stevenage,EFL League One,2000579183,False,False
+Tom Rowbotham,16,Doncaster Rovers,EFL League One,2000579518,False,False
+Freddie Underwood,16,Doncaster Rovers,EFL League One,2000579519,False,False
+Callum Byrne,16,Doncaster Rovers,EFL League One,2000579520,False,False
+Luke Hamer,16,Doncaster Rovers,EFL League One,2000579522,False,False
+Freddie White,16,Doncaster Rovers,EFL League One,2000579523,False,False
+Kaylen Upitis-Thompson,16,Doncaster Rovers,EFL League One,2000579524,False,False
+Marcel Stepniewski,16,Doncaster Rovers,EFL League One,2000579526,False,False
+Glen Ilunga,16,Burnley,Championship,2000579737,False,False
+Elijah Turahirwa,16,Burnley,Championship,2000579738,False,False
+Tadi Murwira,16,Burnley,Championship,2000579739,False,False
+Sam Morley,16,Burnley,Championship,2000579740,False,False
+Terry Leonard,16,Burnley,Championship,2000579741,False,False
+Aiden Huggett,16,Burnley,Championship,2000579742,False,False
+Darren Oshodi,16,Burnley,Championship,2000579743,False,False
+Jas Mmakogu,16,Burnley,Championship,2000579745,False,False
+Miles Lewis,16,Wrexham,Championship,2000579927,False,False
+Finn Bridges,16,Wrexham,Championship,2000579928,False,False
+Joe Williams,16,Wrexham,Championship,2000579929,False,False
+Lenny Lowe,16,Wrexham,Championship,2000579930,False,False
+Ben McEvoy,16,Wrexham,Championship,2000579931,False,False
+Sebastian Saverimutto,16,Wrexham,Championship,2000579932,False,False
+Jayden Smyth,16,Wrexham,Championship,2000579933,False,False
+Evan Lewis,16,Wrexham,Championship,2000579934,False,False
+Aaron Adeniji,16,Millwall,Championship,2000580037,False,False
+George Debell,16,Millwall,Championship,2000580039,False,False
+Tyrese Ndige,16,Millwall,Championship,2000580040,False,False
+Nifemi Olukoya,16,Millwall,Championship,2000580041,False,False
+Ephraim Osayande,16,Millwall,Championship,2000580042,False,False
+Lyndon Snelgrove,17,Millwall,Championship,2000580043,False,False
+Freddie Bourne,16,Blackpool,EFL League One,2000580049,False,False
+Ethan Park,16,Blackpool,EFL League One,2000580050,False,False
+Cian Pawson,16,Blackpool,EFL League One,2000580051,False,False
+Henry Jones,17,Blackpool,EFL League One,2000580052,False,False
+George Hockenhull,16,Blackpool,EFL League One,2000580053,False,False
+Luke Schofield,16,Blackpool,EFL League One,2000580054,False,False
+Nathan Hart,16,Blackpool,EFL League One,2000580055,False,False
+Javari Crooks,16,Fleetwood Town,EFL League Two,2000580281,False,False
+Elijah Green,16,Notts County,EFL League One,2000580682,False,False
+Alfie Whitehead,16,Notts County,EFL League One,2000580683,False,False
+Angus Hahn,16,Notts County,EFL League One,2000580684,False,False
+Harrison Scott,16,Notts County,EFL League One,2000580685,False,False
+Harry Burns,16,Notts County,EFL League One,2000580686,False,False
+Joseph Bryant,16,Notts County,EFL League One,2000580687,False,False
+Tyler Chamberlain,16,Notts County,EFL League One,2000580688,False,False
+Tommy Sinclair,16,Notts County,EFL League One,2000580689,False,False
+Wahab Ojetoro,18,Millwall,Championship,2000580690,False,False
+TJ Ward,16,Huddersfield Town,EFL League One,2000580715,False,False
+Kiyonne Tinker,16,Huddersfield Town,EFL League One,2000580716,False,False
+Fadil Hayes,16,Huddersfield Town,EFL League One,2000580717,False,False
+Fontoh Fortune,16,Huddersfield Town,EFL League One,2000580718,False,False
+Pharrell Bell,16,Huddersfield Town,EFL League One,2000580719,False,False
+Dom Sotomi,16,Huddersfield Town,EFL League One,2000580720,False,False
+El Niño Shelton,16,Huddersfield Town,EFL League One,2000580721,False,False
+Charlie Wrigglesworth,17,Huddersfield Town,EFL League One,2000580738,False,False
+Lemaii Greenaway,16,Huddersfield Town,EFL League One,2000580739,False,False
+Jude Daniels,16,Southampton,Championship,2000582207,False,False
+Max Little,17,Southampton,Championship,2000582208,False,False
+Archie Lovatt,16,Southampton,Championship,2000582210,False,False
+Kynan Duffy,16,Southampton,Championship,2000582212,False,False
+Bobby Martin,16,Southampton,Championship,2000582213,False,False
+Tyler Lemon,16,Southampton,Championship,2000582214,False,False
+George Robinson,16,Southampton,Championship,2000582215,False,False
+Marley Perry,16,Southampton,Championship,2000582216,False,False
+George Wells,16,Southampton,Championship,2000582218,False,False
+Hadley Clark,16,Southampton,Championship,2000582219,False,False
+Osahan Ibie-Agho,16,Rotherham United,EFL League Two,2000582589,False,False
+Harry Davies,16,Port Vale,EFL League Two,2000582652,False,False
+Owen Estcourt,16,Port Vale,EFL League Two,2000582653,False,False
+Billy Holland,16,Port Vale,EFL League Two,2000582654,False,False
+Theo Morgan,16,Port Vale,EFL League Two,2000582655,False,False
+Yannick Ngouana,16,Port Vale,EFL League Two,2000582656,False,False
+Lorenzo O'Rourke,16,Port Vale,EFL League Two,2000582657,False,False
+Ash Sangarwe,16,Port Vale,EFL League Two,2000582658,False,False
+Juan Villavicencio,16,Port Vale,EFL League Two,2000582659,False,False
+Reuben Yates,16,Port Vale,EFL League Two,2000582660,False,False
+Lucas May,16,Exeter City,EFL League Two,2000582692,False,False
+Jayden Sweet,16,Exeter City,EFL League Two,2000582694,False,False
+Sam Ball,16,Bristol Rovers,EFL League Two,2000582754,False,False
+Jayden Joynes,16,Bristol Rovers,EFL League Two,2000582755,False,False
+Leo Kelleher,16,Bristol Rovers,EFL League Two,2000582756,False,False
+Ted Haines,16,Bristol Rovers,EFL League Two,2000582757,False,False
+Jacob Hammonds,16,Bristol Rovers,EFL League Two,2000582758,False,False
+Louie Carr,16,Bristol Rovers,EFL League Two,2000582759,False,False
+Charlie Ball,16,Bristol Rovers,EFL League Two,2000582760,False,False
+Lucas Frisby,16,Bristol Rovers,EFL League Two,2000582761,False,False
+Riley Williams,16,Bromley,EFL League One,2000582793,False,False
+Joshua Cooney,16,Bromley,EFL League One,2000582794,False,False
+Ryan Murphy,16,Bromley,EFL League One,2000582795,False,False
+Freddie Wiltshire,16,Bromley,EFL League One,2000582796,False,False
+Marvellous Ojo,16,Bromley,EFL League One,2000582797,False,False
+Sebastian Amatai,16,Bromley,EFL League One,2000582798,False,False
+Cameron Matovu,16,Bromley,EFL League One,2000582799,False,False
+Yunus Linton,16,Southampton,Championship,2000583190,False,False
+Tariro Darikwa,16,Lincoln City,Championship,2000583292,False,False
+Fletcher Don-Duncan,16,Lincoln City,Championship,2000583293,False,False
+Leo Fifield,16,Lincoln City,Championship,2000583294,False,False
+Sam Male,16,Lincoln City,Championship,2000583295,False,False
+Isaac Shaw,16,Lincoln City,Championship,2000583296,False,False
+Prem Sidhu,16,Lincoln City,Championship,2000583297,False,False
+Aaron Liwala,18,Barnet,EFL League Two,2000583318,False,False
+Anthony Haralambous,16,Barnet,EFL League Two,2000583336,False,False
+Theo Ajala,16,Barnet,EFL League Two,2000583337,False,False
+Nicholas Kilimonis,16,Barnet,EFL League Two,2000583338,False,False
+Noye Richard,16,Barnet,EFL League Two,2000583339,False,False
+Najet Villarreal,16,Barnet,EFL League Two,2000583340,False,False
+Santiago Correa,16,Barnet,EFL League Two,2000583341,False,False
+Mitchell Issott,16,Barnet,EFL League Two,2000583342,False,False
+Stefan Ardeleanu,16,Barnet,EFL League Two,2000583343,False,False
+Aaron Talwar,16,Barnet,EFL League Two,2000583344,False,False
+Stanley Jones,16,Barnet,EFL League Two,2000583345,False,False
+Kavarni Brissett-Levy,16,Barnet,EFL League Two,2000583346,False,False
+O'Zion Hussain,16,Barnet,EFL League Two,2000583347,False,False
+Alex Berger,16,Bristol Rovers,EFL League Two,2000585273,False,False
+Harrison Halpin,17,Newport County,EFL League Two,2000585776,False,False
+Noah Bell,16,Crewe Alexandra,EFL League Two,2000587094,False,False
+Noah Hill,16,Salford City,EFL League Two,2000587341,False,False
+Malakai Dalphy,16,Swansea City,Championship,2000587489,False,False
+Rio Hassan,16,Swansea City,Championship,2000587490,False,False
+Dempsey Singer,16,Swansea City,Championship,2000587491,False,False
+Kamron Williams,16,Swansea City,Championship,2000587492,False,False
+Solomon Baker,16,Swansea City,Championship,2000587493,False,False
+Alffi Hughes,16,Swansea City,Championship,2000587494,False,False
+Buster Morgan,16,Swansea City,Championship,2000587495,False,False
+Harley Douglas-Morton,16,Swansea City,Championship,2000587496,False,False
+Alex Godfrey,16,Swansea City,Championship,2000587498,False,False
+Kit Mulligan,16,Cambridge United,EFL League One,2000587518,False,False
+Elisha Kwaku Wiafe,16,Cambridge United,EFL League One,2000587519,False,False
+Davion Thompson,16,Cambridge United,EFL League One,2000587520,False,False
+Benjamin Boahene,16,Cambridge United,EFL League One,2000587521,False,False
+Regan Pell,16,Mansfield Town,EFL League One,2000589558,False,False
+Sam Vardy,16,Mansfield Town,EFL League One,2000589559,False,False
+Leon Renwick,16,Mansfield Town,EFL League One,2000589560,False,False
+Logan Merry,16,Mansfield Town,EFL League One,2000589561,False,False
+Charlie Rodgers,16,Mansfield Town,EFL League One,2000589562,False,False
+Harry Gardner,16,Mansfield Town,EFL League One,2000589563,False,False
+Ewan Corcoran,17,Mansfield Town,EFL League One,2000589564,False,False
+Xander Gunn,16,Mansfield Town,EFL League One,2000589565,False,False
+Carter Woolley,16,Mansfield Town,EFL League One,2000589566,False,False
+Salif Bamba,18,Birmingham City,Championship,2000590560,False,False
+Taym Al Sammour,16,Peterborough United,EFL League One,2000591265,False,False
+Nathaniel Joseph,16,Peterborough United,EFL League One,2000591266,False,False
+Junior Crozier,16,Peterborough United,EFL League One,2000591267,False,False
+Maxim Mlityalwa,16,Peterborough United,EFL League One,2000591268,False,False
+Luca Christoudias,16,Peterborough United,EFL League One,2000591269,False,False
+Chibuzo Okoli,16,Peterborough United,EFL League One,2000591270,False,False
+Bamlak Dagne,16,Peterborough United,EFL League One,2000591271,False,False
+Prosper Sango,16,Peterborough United,EFL League One,2000591272,False,False
+Stan Dunne,18,Bristol Rovers,EFL League Two,2000591458,False,False
+Malaki Golding,16,Grimsby Town,EFL League Two,2000593134,False,False
+Noah Hutton,16,Grimsby Town,EFL League Two,2000593136,False,False
+Rhys Barrett,17,Newport County,EFL League Two,2000593570,False,False
+Luca McCourtie,16,Birmingham City,Championship,2000594434,False,False
+Dominik Ziolkowski,16,Birmingham City,Championship,2000594435,False,False
+Liam Taylor,16,Birmingham City,Championship,2000594436,False,False
+Zach Van Der Graaf,16,Derby County,Championship,2000594508,False,False
+Juran McKayle,16,Birmingham City,Championship,2000594810,False,False
+Alex McNicholas,16,Lincoln City,Championship,2000595590,False,False
+Adrian Gregory,16,AFC Wimbledon,EFL League One,2000595911,False,False
+Thierry Henry,16,AFC Wimbledon,EFL League One,2000595912,False,False
+Alfie Williams,16,Newport County,EFL League Two,2000596893,False,False
+Zac Hopkins,16,Newport County,EFL League Two,2000596894,False,False
+Jac Jones,16,Newport County,EFL League Two,2000596895,False,False
+Alfie Bennett,17,Newport County,EFL League Two,2000596896,False,False
+Charlie Griffin,16,Newport County,EFL League Two,2000596897,False,False
+Harvey Dimodica-Harding,16,Newport County,EFL League Two,2000596898,False,False
